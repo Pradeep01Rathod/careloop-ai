@@ -1,0 +1,21 @@
+# Phase 1 dependencies (FastAPI core, configuration, testing)
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+httpx>=0.27.0,<1.0.0
+pytest>=8.3.0,<9.0.0
+
+# Phase 2 dependencies (PostgreSQL, SQLAlchemy 2, Alembic, pgvector, timezones)
+SQLAlchemy>=2.1.0,<3.0.0
+psycopg[binary]>=3.3.0,<4.0.0
+alembic>=1.14.0,<2.0.0
+pgvector>=0.5.0,<1.0.0
+tzdata>=2024.1
+
+# Phase 5-7 dependencies (OpenAI SDK, Voice WebSockets)
+openai>=1.58.0,<3.0.0
+websockets>=13.0,<18.0
+
+# Phase 10A security dependencies (Supabase Auth JWT / JWKS verification)
+PyJWT[crypto]>=2.9.0,<3.0.0
